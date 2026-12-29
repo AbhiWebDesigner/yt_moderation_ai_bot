@@ -3,6 +3,7 @@
 AI YouTube comment and live chat moderation.
 
 - Official site: https://moderateai.site
+- Live demo: https://moderateai.site/demo
 - Contact: ModerateAiSite@protonmail.com
 
 ## Run
